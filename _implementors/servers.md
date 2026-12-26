@@ -303,6 +303,7 @@ index: 1
 | [Thrift](https://thrift.apache.org/) | [Pengfei Jiang](https://github.com/joyme123) | [thrift-ls](https://github.com/joyme123/thrift-ls) | Go |
 | [Thrift](https://thrift.apache.org/) | [ocfbnj](https://github.com/ocfbnj) | [thrift-ls](https://github.com/ocfbnj/thrift-ls) | Rust |
 | [Tibbo Basic](https://docs.tibbo.com/taiko/) | [Tibbo](https://tibbo.com) | [tibbo-basic](https://github.com/tibbotech/tibbo-basic) | Tibbo Basic |
+| Tok | Erin Skinner (Erinsahootie) | [tok-lsp](https://github.com/Erinsahootie/tok-lsp) | Python |
 | [TOML](https://toml.io/) | [Ferenc Tamás and contributors](https://github.com/tamasfe/taplo/graphs/contributors) | [Taplo](https://github.com/tamasfe/taplo) | Rust |
 | [TOML](https://toml.io/) | [yassun7010](https://github.com/yassun7010) | [Tombi](https://github.com/tombi-toml/tombi) | Rust |
 | [Topaz](https://topaz.ooo) | [STUDIO HAZE](https://github.com/studiohaze) | [Topaz (`topaz lsp`)](https://github.com/studiohaze/topaz) | Rust |
